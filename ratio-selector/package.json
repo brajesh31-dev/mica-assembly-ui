@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-ratio-selector",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose a gear ratio from three real options in a gearbox.",
+  "main": "ratio-selector.js",
+  "exports": {
+    ".": "./ratio-selector.js",
+    "./style.css": "./ratio-selector.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "ratio-selector.js",
+    "ratio-selector.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "ratio-selector"
+  }
+}
