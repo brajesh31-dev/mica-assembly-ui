@@ -31,3 +31,5 @@ Inspection: the movable lens magnifies the same board image at actual selected c
 Inventory: sorting gate bins represent actual matching counts; rack order follows stable sort; cabinet selection exposes real record quantities; allocated tokens obey the twelve-unit conservation rule; two-bin allocation always preserves total quantity.
 
 Document mechanisms: firmware cells fill only for caller-supplied progress; verification head lowers only on a supplied result; copy plate emerges only after actual clipboard success; draft cartridge seats after explicit local save; archive cards follow actual local archive entries.
+
+Final mechanisms: protected removal opens a native dialog, retry only completes on matching caller result, history restores exact snapshots, export previews the actual bytes requested for download, and review confirms an exact validated draft.
