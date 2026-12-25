@@ -11,3 +11,9 @@ The core state and art are deliberately separated. The three components use brow
 | User events | input/change | Application supplies progress | input while drag, change on commit |
 
 See [accessibility](ACCESSIBILITY.md) and [choreography](CHOREOGRAPHY.md).
+
+## Companions
+
+- [Module Grid](../module-grid/): three independent checkboxes with repeated form values.
+- [Assembly Queue](../assembly-queue/): sortable order, undo and form integration.
+- [Calibration Offset](../calibration-offset/): signed rotary offset with keyboard, pointer cancellation and reset.
