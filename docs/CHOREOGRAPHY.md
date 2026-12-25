@@ -25,3 +25,5 @@ Selection fixtures: signal lever travels to either position; the inspection latc
 Time fixtures: a true tally changes under its cap, a stopwatch hand follows monotonic remaining time, a magnetic calendar date tile marks a valid ISO date, independent time rails maintain a thirty-minute interval, and the schedule pegs follow actual selected weekdays.
 
 Intake and routing: actual locally selected file cards seat in the bay; valid JSON engages the connector and malformed data cannot change selection; cable paths match unique destination assignments; dependency chips move only in valid orders; comparison uses aligned images and real clipping.
+
+Inspection: the movable lens magnifies the same board image at actual selected coordinates; hue and saturation drive a true HSL swatch; rating seats actual chosen material coupons; the heat pointer and lamp only show caller-provided status; notification sheets are fed or returned based on real priority queue state.
