@@ -1,3 +1,8 @@
+import './queue-filter/queue-filter.js';
+import './sort-rack/sort-rack.js';
+import './inventory-grid/inventory-grid.js';
+import './capacity-budget/capacity-budget.js';
+import './part-quantity-split/part-quantity-split.js';
 import './inspection-zoom/inspection-zoom.js';
 import './color-calibration/color-calibration.js';
 import './material-rating/material-rating.js';
