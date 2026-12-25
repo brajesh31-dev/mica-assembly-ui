@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-heat-status",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Visualize an externally supplied status without simulating real temperature.",
+  "main": "heat-status.js",
+  "exports": {
+    ".": "./heat-status.js",
+    "./style.css": "./heat-status.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "heat-status.js",
+    "heat-status.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "heat-status"
+  }
+}
