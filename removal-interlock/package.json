@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-removal-interlock",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Confirm local record removal with a native dialog and undo.",
+  "main": "removal-interlock.js",
+  "exports": {
+    ".": "./removal-interlock.js",
+    "./style.css": "./removal-interlock.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "removal-interlock.js",
+    "removal-interlock.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "removal-interlock"
+  }
+}
