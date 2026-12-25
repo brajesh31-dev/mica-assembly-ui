@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-signal-notice",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Dismiss and undo real local priority-ordered notices.",
+  "main": "signal-notice.js",
+  "exports": {
+    ".": "./signal-notice.js",
+    "./style.css": "./signal-notice.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "signal-notice.js",
+    "signal-notice.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "signal-notice"
+  }
+}
