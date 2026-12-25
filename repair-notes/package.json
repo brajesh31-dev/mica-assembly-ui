@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-repair-notes",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Edit a real multiline note on a technician slate.",
+  "main": "repair-notes.js",
+  "exports": {
+    ".": "./repair-notes.js",
+    "./style.css": "./repair-notes.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "repair-notes.js",
+    "repair-notes.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "repair-notes"
+  }
+}
