@@ -29,9 +29,19 @@
     "./inspection-check": "./inspection-check/inspection-check.js",
     "./power-profile": "./power-profile/power-profile.js",
     "./torque-slider": "./torque-slider/torque-slider.js",
-    "./ratio-selector": "./ratio-selector/ratio-selector.js"
+    "./ratio-selector": "./ratio-selector/ratio-selector.js",
+    "./precision-stepper": "./precision-stepper/precision-stepper.js",
+    "./bench-timer": "./bench-timer/bench-timer.js",
+    "./shift-calendar": "./shift-calendar/shift-calendar.js",
+    "./maintenance-window": "./maintenance-window/maintenance-window.js",
+    "./cycle-schedule": "./cycle-schedule/cycle-schedule.js"
   },
   "files": [
+    "cycle-schedule",
+    "maintenance-window",
+    "shift-calendar",
+    "bench-timer",
+    "precision-stepper",
     "ratio-selector",
     "torque-slider",
     "power-profile",
