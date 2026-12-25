@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-firmware-progress",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Visualize caller-supplied progress without simulating a hardware update.",
+  "main": "firmware-progress.js",
+  "exports": {
+    ".": "./firmware-progress.js",
+    "./style.css": "./firmware-progress.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "firmware-progress.js",
+    "firmware-progress.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "firmware-progress"
+  }
+}
