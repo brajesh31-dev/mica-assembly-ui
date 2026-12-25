@@ -1,0 +1,3 @@
+# Mica Assembly UI authoring guide
+
+Choose a physical mechanism that already performs the UI function. Isolate moving layers as transparent WebP—not an image of a control. Work from one fixed camera. Identify the value, gesture, contact frame, cancellation, and reverse path before coding. Use one semantic contract per component and maintain exact application state independent of motion or audio. Test ordinary and reduced motion, keyboard and pointer, forms, reset, interruption, and 320/390/930 widths. Preview the actual gallery before release. Avoid repeating one decorative shell across components.
