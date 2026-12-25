@@ -49,9 +49,19 @@
     "./sort-rack": "./sort-rack/sort-rack.js",
     "./inventory-grid": "./inventory-grid/inventory-grid.js",
     "./capacity-budget": "./capacity-budget/capacity-budget.js",
-    "./part-quantity-split": "./part-quantity-split/part-quantity-split.js"
+    "./part-quantity-split": "./part-quantity-split/part-quantity-split.js",
+    "./firmware-progress": "./firmware-progress/firmware-progress.js",
+    "./verification-seal": "./verification-seal/verification-seal.js",
+    "./tool-copy": "./tool-copy/tool-copy.js",
+    "./work-order-save": "./work-order-save/work-order-save.js",
+    "./archive-drawer": "./archive-drawer/archive-drawer.js"
   },
   "files": [
+    "archive-drawer",
+    "work-order-save",
+    "tool-copy",
+    "verification-seal",
+    "firmware-progress",
     "part-quantity-split",
     "capacity-budget",
     "inventory-grid",
