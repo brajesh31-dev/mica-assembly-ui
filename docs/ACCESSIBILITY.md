@@ -25,3 +25,5 @@ Intake uses file inputs and explicit local limits. Every cable, dependency move 
 Inspection supports keyboard lens movement and native sliders, rating radio choices, explicit supplied status and reversible priority notice dismissal.
 
 Inventory uses native select, buttons and range inputs; record quantities, remaining budget and exact allocation have live announcements.
+
+Progress and verification convey caller-supplied state; copy, local storage, archive and restore buttons report actual results. No hardware action or external network upload.
