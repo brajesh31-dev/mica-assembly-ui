@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-work-order-save",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Save and restore an explicit local work-order draft.",
+  "main": "work-order-save.js",
+  "exports": {
+    ".": "./work-order-save.js",
+    "./style.css": "./work-order-save.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "work-order-save.js",
+    "work-order-save.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "work-order-save"
+  }
+}
