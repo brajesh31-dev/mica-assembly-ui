@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-sensor-breadcrumb",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Follow an actual hierarchical path of linked sensor tags.",
+  "main": "sensor-breadcrumb.js",
+  "exports": {
+    ".": "./sensor-breadcrumb.js",
+    "./style.css": "./sensor-breadcrumb.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "sensor-breadcrumb.js",
+    "sensor-breadcrumb.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "sensor-breadcrumb"
+  }
+}
