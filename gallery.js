@@ -1,3 +1,8 @@
+import './dock-navigation/dock-navigation.js';
+import './junction-tabs/junction-tabs.js';
+import './sensor-breadcrumb/sensor-breadcrumb.js';
+import './carrier-pagination/carrier-pagination.js';
+import './station-search/station-search.js';
 import './diagnostic-tree/diagnostic-tree.js';
 import './service-lock/service-lock.js';
 import './recovery-arm/recovery-arm.js';
@@ -15,3 +20,5 @@ progress.addEventListener('input',sync);buttons.forEach(b=>b.addEventListener('c
 
 const recovery=document.querySelector('mica-recovery-arm');let nextModule=1;recovery.record('Module A installed');document.querySelector('#place-module').addEventListener('click',()=>recovery.record('Module '+(++nextModule)+' installed'));
 const agent=document.querySelector('mica-agent-dock');document.querySelector('#agent-state').addEventListener('change',e=>{agent.value=e.target.value;agent.message='Supplied demo state: '+e.target.value});
+
+document.querySelector('#restore-path').addEventListener('click',()=>{location.hash='sensor-terminal';document.querySelector('mica-sensor-breadcrumb').value=4});
