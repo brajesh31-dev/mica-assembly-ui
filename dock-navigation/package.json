@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-dock-navigation",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Navigate between real workshop destinations with physical docked links.",
+  "main": "dock-navigation.js",
+  "exports": {
+    ".": "./dock-navigation.js",
+    "./style.css": "./dock-navigation.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "dock-navigation.js",
+    "dock-navigation.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "dock-navigation"
+  }
+}
