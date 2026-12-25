@@ -5,3 +5,7 @@
 - Alignment Range exposes two labeled slider roles, current values and constrained bounds. Arrow keys change a single unit, Page Up/Down ten, Home/End to bounds. Pointer cancellation restores the preceding pair.
 - Native focus rings remain visible. Reduced motion eliminates decorative transitions but leaves functionality available. The components require no sound, and optional sound defaults off.
 - Responsive demo tests cover 930, 390 and 320 CSS pixels in Chromium. Other browsers and assistive technologies must be reviewed before asserting support.
+
+- Module Grid exposes independently checkable buttons with native keyboard activation and repeated FormData keys.
+- Assembly Queue provides drag, click source/destination and Alt+arrow reorder with focus retention; invalid drops preserve state.
+- Calibration Offset is a labeled slider driven by angular input, with arrow, Page, Home, End and Zero alternatives.
