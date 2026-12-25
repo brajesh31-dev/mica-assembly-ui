@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-access-pad",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Enter a local six-digit demonstration code; no authentication.",
+  "main": "access-pad.js",
+  "exports": {
+    ".": "./access-pad.js",
+    "./style.css": "./access-pad.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "access-pad.js",
+    "access-pad.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "access-pad"
+  }
+}
