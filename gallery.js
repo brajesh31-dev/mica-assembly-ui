@@ -1,3 +1,6 @@
+import './module-grid/module-grid.js';
+import './assembly-queue/assembly-queue.js';
+import './calibration-offset/calibration-offset.js';
 import './tool-bay/tool-bay.js';
 import './assembly-progress/assembly-progress.js';
 import './alignment-range/alignment-range.js';
