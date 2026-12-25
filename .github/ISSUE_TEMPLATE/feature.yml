@@ -1,0 +1,16 @@
+name: Component improvement
+description: Suggest a useful, distinct interaction or fix.
+title: "[Feature]: "
+labels: []
+body:
+  - type: textarea
+    attributes:
+      label: Actual use case and current limitation
+      description: Describe the application state and the interaction, not only a visual style.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Keyboard, touch and reduced motion expectations
+    validations:
+      required: true
