@@ -13,3 +13,5 @@
 - Diagnostic Tree uses labeled disclosure buttons and correct expanded state. Service Lock is a form-associated switch. Recovery Arm exposes a real undo button disabled when empty. Agent Dock supplies live status text independent of art.
 
 Navigation anchors preserve link semantics; breadcrumbs identify the current path. Junction Tabs provides a tablist and tabpanel with roving focus. Carrier Pagination has bounded, labeled buttons and aria-current. Station Search supports a named combobox, actual listbox options, arrow navigation, Enter, Escape and empty state.
+
+The form fixtures use native select, input, password input, textarea and buttons, with accessible names, form reset, keyboard operation and reduced-motion transitions. The access pad is demonstration-only; never enter real credentials.
