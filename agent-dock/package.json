@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-agent-dock",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Display actual supplied agent status through original character poses.",
+  "main": "agent-dock.js",
+  "exports": {
+    ".": "./agent-dock.js",
+    "./style.css": "./agent-dock.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "agent-dock.js",
+    "agent-dock.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "agent-dock"
+  }
+}
