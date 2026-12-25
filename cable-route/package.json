@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-cable-route",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Connect real source and destination pairs without occupying a destination twice.",
+  "main": "cable-route.js",
+  "exports": {
+    ".": "./cable-route.js",
+    "./style.css": "./cable-route.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "cable-route.js",
+    "cable-route.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "cable-route"
+  }
+}
