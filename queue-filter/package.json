@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-queue-filter",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Filter actual work orders by their supplied status.",
+  "main": "queue-filter.js",
+  "exports": {
+    ".": "./queue-filter.js",
+    "./style.css": "./queue-filter.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "queue-filter.js",
+    "queue-filter.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "queue-filter"
+  }
+}
