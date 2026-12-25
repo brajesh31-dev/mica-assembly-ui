@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-station-search",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Filter and select actual station records within a scanner.",
+  "main": "station-search.js",
+  "exports": {
+    ".": "./station-search.js",
+    "./style.css": "./station-search.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "station-search.js",
+    "station-search.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "station-search"
+  }
+}
