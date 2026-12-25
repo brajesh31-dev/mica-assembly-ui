@@ -1,0 +1,11 @@
+const art=n=>new URL('./art/'+n+'.webp',import.meta.url).href;
+export const formatSerial=v=>'MCA-'+String(v??'').toUpperCase().replace(/^MCA-?/,'').replace(/[^A-Z0-9]/g,'').slice(0,4);
+export class MicaSerialInput extends HTMLElement{
+ static formAssociated=true;static observedAttributes=['value','disabled'];#f;
+ constructor(){super();this.#f=this.attachInternals();this.attachShadow({mode:'open'});this.shadowRoot.innerHTML=`<link rel="stylesheet" href="${new URL('./serial-input.css',import.meta.url)}"><div class="engraver"><img src="${art('engraver')}" alt=""><label class="field"><span>MCA-</span><input aria-label="Serial suffix" maxlength="4" autocomplete="off" spellcheck="false" placeholder="0000"></label><img class="roller" src="${art('roller')}" alt=""><div class="label"><img src="${art('plate')}" alt=""><span></span></div></div><output aria-live="polite"></output>`;let i=this.shadowRoot.querySelector('input');i.addEventListener('input',()=>{i.value=i.value.toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,4);this.#paint()})}
+ connectedCallback(){this.value=this.getAttribute('value')||''}attributeChangedCallback(n){if(n==='value')this.value=this.getAttribute('value')||'';else this.#paint()}
+ get value(){let v=this.shadowRoot.querySelector('input').value;return v?'MCA-'+v:''}set value(v){this.shadowRoot.querySelector('input').value=formatSerial(v).slice(4);this.#paint()}
+ formResetCallback(){this.value=this.getAttribute('value')||''}formStateRestoreCallback(v){this.value=v}formDisabledCallback(){this.#paint()}
+ #paint(){let s=this.shadowRoot,i=s.querySelector('input'),valid=i.value.length===4,label=s.querySelector('.label');i.disabled=this.hasAttribute('disabled')||this.matches(':disabled');label.classList.toggle('ready',valid);label.querySelector('span').textContent=this.value||'MCA-';s.querySelector('.roller').classList.toggle('on',valid);s.querySelector('output').textContent=valid?'Valid serial: '+this.value:i.value?'Enter four letters or digits':'Awaiting serial';this.#f.setFormValue(this.value);this.#f.setValidity(valid||!i.value?{}:{patternMismatch:true},valid||!i.value?'':'Use four letters or digits.',i)}
+}
+if(!customElements.get('mica-serial-input'))customElements.define('mica-serial-input',MicaSerialInput)
