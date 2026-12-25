@@ -7,12 +7,18 @@
   "exports": {
     "./tool-bay": "./tool-bay/tool-bay.js",
     "./assembly-progress": "./assembly-progress/assembly-progress.js",
-    "./alignment-range": "./alignment-range/alignment-range.js"
+    "./alignment-range": "./alignment-range/alignment-range.js",
+    "./module-grid": "./module-grid/module-grid.js",
+    "./assembly-queue": "./assembly-queue/assembly-queue.js",
+    "./calibration-offset": "./calibration-offset/calibration-offset.js"
   },
   "files": [
     "tool-bay",
     "assembly-progress",
     "alignment-range",
+    "calibration-offset",
+    "assembly-queue",
+    "module-grid",
     "gallery.js",
     "gallery.css",
     "index.html",
