@@ -19,3 +19,5 @@ Diagnostic Tree hinges an individually rendered cover over each actual branch. S
 Navigation: the active physical marker or docked icon moves only when the selected route or panel changes. Breadcrumbs shorten on real navigation. The inspection carrier moves to the actual selected page. Station Search uses a real input inset in the scanner aperture and renders only matching card records.
 
 Form fixtures: a selected part descends from the dispenser, physical label plates feed only for accepted tags, keypad caps depress independently of the actual local input, serial plates visibly emerge on four valid characters, and the slate stylus responds to focus while its lamp indicates nonempty notes. All use native input elements and actual form values.
+
+Selection fixtures: signal lever travels to either position; the inspection latch lowers only for a confirmed checkbox; motor cartridges seat according to the radio selection; the spring expands with the actual range value; chosen gear rotates briefly on selection. No real machinery is controlled.
