@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-service-lock",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Engage a reversible preference lock with a physical interlock.",
+  "main": "service-lock.js",
+  "exports": {
+    ".": "./service-lock.js",
+    "./style.css": "./service-lock.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "service-lock.js",
+    "service-lock.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "service-lock"
+  }
+}
