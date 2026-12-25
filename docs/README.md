@@ -1,0 +1,13 @@
+# Mica Assembly documentation
+
+The core state and art are deliberately separated. The three components use browser-native custom elements, external local WebP assets, and shadow-root CSS. Each component can be imported directly or installed independently.
+
+| API | Tool Bay | Assembly Progress | Alignment Range |
+|---|---|---|---|
+| `value` | brush, probe, grip, or empty | integer 0–5 | pair of integers |
+| `disabled` | Supported | Read-only meter | Supported |
+| Native forms | Selected tool or no value | Not an input | Comma-separated pair |
+| Programmatic set | No user events | Updates progress visual | No user events |
+| User events | input/change | Application supplies progress | input while drag, change on commit |
+
+See [accessibility](ACCESSIBILITY.md) and [choreography](CHOREOGRAPHY.md).
