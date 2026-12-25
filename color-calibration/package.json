@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-color-calibration",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Set precise hue and saturation and see the actual color.",
+  "main": "color-calibration.js",
+  "exports": {
+    ".": "./color-calibration.js",
+    "./style.css": "./color-calibration.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "color-calibration.js",
+    "color-calibration.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "color-calibration"
+  }
+}
