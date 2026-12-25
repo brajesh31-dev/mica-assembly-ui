@@ -1,3 +1,8 @@
+import './firmware-progress/firmware-progress.js';
+import './verification-seal/verification-seal.js';
+import './tool-copy/tool-copy.js';
+import './work-order-save/work-order-save.js';
+import './archive-drawer/archive-drawer.js';
 import './queue-filter/queue-filter.js';
 import './sort-rack/sort-rack.js';
 import './inventory-grid/inventory-grid.js';
@@ -58,3 +63,6 @@ function filterGallery(){const q=gallerySearch.value.trim().toLocaleLowerCase();
 gallerySearch.addEventListener('input',filterGallery);galleryCategory.addEventListener('change',filterGallery);document.querySelector('#gallery-reset').addEventListener('click',()=>{gallerySearch.value='';galleryCategory.value='';filterGallery();gallerySearch.focus()});filterGallery();
 
 document.querySelector("#demo-heat").addEventListener("change",e=>document.querySelector("mica-heat-status").value=e.target.value);
+
+document.querySelector("#firmware-demo").addEventListener("input",e=>document.querySelector("mica-firmware-progress").value=Number(e.target.value));
+document.querySelector("#verification-demo").addEventListener("change",e=>document.querySelector("mica-verification-seal").value=e.target.value);
