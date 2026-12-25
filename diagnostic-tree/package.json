@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-diagnostic-tree",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Open mechanical cover plates to inspect hierarchical diagnostic entries.",
+  "main": "diagnostic-tree.js",
+  "exports": {
+    ".": "./diagnostic-tree.js",
+    "./style.css": "./diagnostic-tree.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "diagnostic-tree.js",
+    "diagnostic-tree.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "diagnostic-tree"
+  }
+}
