@@ -17,3 +17,5 @@ Navigation anchors preserve link semantics; breadcrumbs identify the current pat
 The form fixtures use native select, input, password input, textarea and buttons, with accessible names, form reset, keyboard operation and reduced-motion transitions. The access pad is demonstration-only; never enter real credentials.
 
 Signal and inspection toggles use native checkboxes; motor and ratio selections use native radios, and the torque range supports arrow keys and native boundaries. All retain form reset and reduced motion.
+
+Time fixtures use real native buttons and inputs, correctly formatted dates, constrained ranges, independent weekday choices and a local monotonic timer.
