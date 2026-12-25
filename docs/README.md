@@ -17,3 +17,10 @@ See [accessibility](ACCESSIBILITY.md) and [choreography](CHOREOGRAPHY.md).
 - [Module Grid](../module-grid/): three independent checkboxes with repeated form values.
 - [Assembly Queue](../assembly-queue/): sortable order, undo and form integration.
 - [Calibration Offset](../calibration-offset/): signed rotary offset with keyboard, pointer cancellation and reset.
+
+## Additional functional companions
+
+- Diagnostic Tree: controlled disclosure and supplied branch data.
+- Service Lock: physical form-associated switch.
+- Recovery Arm: record and undo local values.
+- Agent Dock: supplied agent state and message.
