@@ -1,0 +1,2 @@
+# Mica Assembly UI
+Original robotics workshop web controls. Individual folders contain module, CSS, WebP assets, demo and package metadata. See docs/README.md for API contract, docs/CHOREOGRAPHY.md for visual behavior and docs/ACCESSIBILITY.md for keyboard and form semantics. Do not infer external hardware state from illustrations.
