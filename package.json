@@ -39,9 +39,19 @@
     "./connector-drop": "./connector-drop/connector-drop.js",
     "./cable-route": "./cable-route/cable-route.js",
     "./task-dependencies": "./task-dependencies/task-dependencies.js",
-    "./parts-compare": "./parts-compare/parts-compare.js"
+    "./parts-compare": "./parts-compare/parts-compare.js",
+    "./inspection-zoom": "./inspection-zoom/inspection-zoom.js",
+    "./color-calibration": "./color-calibration/color-calibration.js",
+    "./material-rating": "./material-rating/material-rating.js",
+    "./heat-status": "./heat-status/heat-status.js",
+    "./signal-notice": "./signal-notice/signal-notice.js"
   },
   "files": [
+    "signal-notice",
+    "heat-status",
+    "material-rating",
+    "color-calibration",
+    "inspection-zoom",
     "parts-compare",
     "task-dependencies",
     "cable-route",
