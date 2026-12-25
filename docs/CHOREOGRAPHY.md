@@ -1,0 +1,11 @@
+# Choreography and making of
+
+The light workshop palette is ivory, graphite, cobalt and orange. Rendered original layers are separate alpha WebPs, not a single screenshot. Asset occlusion and motion follow the component's true value.
+
+| Mechanism | Gesture | Contact / settle | Reverse |
+|---|---|---|---|
+| Tool Bay | Move an actual tool image toward an empty socket | Value changes at user commit; tool rotates into the visible socket (510 ms) | Eject returns to the tool well (390 ms); invalid drag keeps prior state |
+| Assembly Progress | Application supplies a stage | Each available part moves into the rendered assembly (600 ms maximum) | Regressing progress removes the same layer, not a replacement screen |
+| Alignment Range | Move either ridged jaw | A five-unit minimum gap remains invariant; exact value follows the pointer | Move in either direction, or cancel to restore the initial pair |
+
+The concept studies were generated before implementation; the sprite atlases were generated from the selected visual direction, converted to independently addressable WebPs, and sized with consistent attachment points. Contact sound uses a brief, opt-in Web Audio tone. Motion can be disabled without changing any value. Gallery automation does not falsely present a completed operation.
