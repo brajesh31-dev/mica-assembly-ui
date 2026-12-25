@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-export-manifest",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Preview and download the exact local CSV or JSON manifest.",
+  "main": "export-manifest.js",
+  "exports": {
+    ".": "./export-manifest.js",
+    "./style.css": "./export-manifest.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "export-manifest.js",
+    "export-manifest.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "export-manifest"
+  }
+}
