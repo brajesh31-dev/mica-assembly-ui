@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-batch-intake",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select multiple local files, with real limits and removal.",
+  "main": "batch-intake.js",
+  "exports": {
+    ".": "./batch-intake.js",
+    "./style.css": "./batch-intake.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "batch-intake.js",
+    "batch-intake.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "batch-intake"
+  }
+}
