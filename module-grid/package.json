@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-module-grid",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose independent modules by seating them in a physical dock.",
+  "main": "module-grid.js",
+  "exports": {
+    ".": "./module-grid.js",
+    "./style.css": "./module-grid.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "module-grid.js",
+    "module-grid.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "module-grid"
+  }
+}
