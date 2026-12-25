@@ -1,0 +1,10 @@
+const art=n=>new URL('./art/'+n+'.webp',import.meta.url).href;
+export class MicaModuleSelect extends HTMLElement{
+ static formAssociated=true;static observedAttributes=['disabled','value'];#f;
+ constructor(){super();this.#f=this.attachInternals();this.attachShadow({mode:'open'});this.shadowRoot.innerHTML=`<link rel="stylesheet" href="${new URL('./module-select.css',import.meta.url)}"><div class="dispenser"><img src="${art('dispenser')}" alt=""><img class="part" alt=""><label class="screen">Module<select aria-label="Module"><option value="">Choose module</option><option value="motor">Motor</option><option value="sensor">Sensor</option><option value="relay">Relay</option><option value="bearing">Bearing</option></select></label></div><output aria-live="polite"></output>`;let input=this.shadowRoot.querySelector('select');input.addEventListener('change',()=>{this.#paint();this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))})}
+ connectedCallback(){this.value=this.getAttribute('value')||''}attributeChangedCallback(n){if(n==='value')this.value=this.getAttribute('value')||'';else this.#paint()}
+ get value(){return this.shadowRoot.querySelector('select').value}set value(v){this.shadowRoot.querySelector('select').value=v;this.#paint()}
+ formResetCallback(){this.value=this.getAttribute('value')||''}formStateRestoreCallback(v){this.value=v}formDisabledCallback(){this.#paint()}
+ #paint(){let s=this.shadowRoot,input=s.querySelector('select'),part=s.querySelector('.part');input.disabled=this.hasAttribute('disabled')||this.matches(':disabled');this.#f.setFormValue(this.value||null);part.hidden=!this.value;if(this.value){part.src=art(this.value);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)part.animate([{transform:'translateY(-36%)',opacity:.2},{transform:'translateY(0)',opacity:1}],{duration:430,easing:'cubic-bezier(.2,.8,.2,1)'})}s.querySelector('output').textContent=this.value?input.selectedOptions[0].textContent+' dispensed':'No module selected'}
+}
+if(!customElements.get('mica-module-select'))customElements.define('mica-module-select',MicaModuleSelect)
