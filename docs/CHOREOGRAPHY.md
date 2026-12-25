@@ -23,3 +23,5 @@ Form fixtures: a selected part descends from the dispenser, physical label plate
 Selection fixtures: signal lever travels to either position; the inspection latch lowers only for a confirmed checkbox; motor cartridges seat according to the radio selection; the spring expands with the actual range value; chosen gear rotates briefly on selection. No real machinery is controlled.
 
 Time fixtures: a true tally changes under its cap, a stopwatch hand follows monotonic remaining time, a magnetic calendar date tile marks a valid ISO date, independent time rails maintain a thirty-minute interval, and the schedule pegs follow actual selected weekdays.
+
+Intake and routing: actual locally selected file cards seat in the bay; valid JSON engages the connector and malformed data cannot change selection; cable paths match unique destination assignments; dependency chips move only in valid orders; comparison uses aligned images and real clipping.
