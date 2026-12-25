@@ -1,3 +1,8 @@
+import './inspection-zoom/inspection-zoom.js';
+import './color-calibration/color-calibration.js';
+import './material-rating/material-rating.js';
+import './heat-status/heat-status.js';
+import './signal-notice/signal-notice.js';
 import './batch-intake/batch-intake.js';
 import './connector-drop/connector-drop.js';
 import './cable-route/cable-route.js';
@@ -46,3 +51,5 @@ document.querySelector('#restore-path').addEventListener('click',()=>{location.h
 const gallerySearch=document.querySelector('#gallery-search'),galleryCategory=document.querySelector('#gallery-category'),galleryCount=document.querySelector('#gallery-count'),entries=[...document.querySelectorAll('.entry')];
 function filterGallery(){const q=gallerySearch.value.trim().toLocaleLowerCase();let count=0;for(const entry of entries){const matchesText=(entry.querySelector('h2').textContent+' '+entry.querySelector('.desc').textContent).toLocaleLowerCase().includes(q);const matchesCategory=!galleryCategory.value||entry.dataset.category===galleryCategory.value;entry.hidden=!(matchesText&&matchesCategory);if(!entry.hidden)count++}galleryCount.textContent=count+' of '+entries.length+' components'}
 gallerySearch.addEventListener('input',filterGallery);galleryCategory.addEventListener('change',filterGallery);document.querySelector('#gallery-reset').addEventListener('click',()=>{gallerySearch.value='';galleryCategory.value='';filterGallery();gallerySearch.focus()});filterGallery();
+
+document.querySelector("#demo-heat").addEventListener("change",e=>document.querySelector("mica-heat-status").value=e.target.value);
