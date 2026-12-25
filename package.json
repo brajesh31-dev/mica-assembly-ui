@@ -10,7 +10,11 @@
     "./alignment-range": "./alignment-range/alignment-range.js",
     "./module-grid": "./module-grid/module-grid.js",
     "./assembly-queue": "./assembly-queue/assembly-queue.js",
-    "./calibration-offset": "./calibration-offset/calibration-offset.js"
+    "./calibration-offset": "./calibration-offset/calibration-offset.js",
+    "./diagnostic-tree": "./diagnostic-tree/diagnostic-tree.js",
+    "./service-lock": "./service-lock/service-lock.js",
+    "./recovery-arm": "./recovery-arm/recovery-arm.js",
+    "./agent-dock": "./agent-dock/agent-dock.js"
   },
   "files": [
     "tool-bay",
@@ -19,6 +23,10 @@
     "calibration-offset",
     "assembly-queue",
     "module-grid",
+    "agent-dock",
+    "recovery-arm",
+    "service-lock",
+    "diagnostic-tree",
     "gallery.js",
     "gallery.css",
     "index.html",
