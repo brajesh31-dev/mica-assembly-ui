@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-tool-bay",
+  "version": "0.1.0",
+  "description": "Select an interchangeable robot tool.",
+  "type": "module",
+  "main": "tool-bay.js",
+  "exports": {
+    ".": "./tool-bay.js",
+    "./style.css": "./tool-bay.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "tool-bay.js",
+    "tool-bay.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "tool-bay"
+  },
+  "author": "Brajesh Kumar"
+}
