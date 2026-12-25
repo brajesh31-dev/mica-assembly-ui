@@ -8,3 +8,5 @@ footer{border-top:1px solid #b5c3d3;padding:18px 0 30px;font-size:12px;color:#53
 @media(max-width:720px){.shell{width:calc(100% - 32px)}.gallery{grid-template-columns:1fr;gap:34px}.intro{display:block}.sound{margin:10px 0}.nav{gap:10px}.entry.wide{grid-column:auto}header{align-items:flex-start}}@media(max-width:365px){.shell{width:calc(100% - 24px)}.nav a:nth-child(2){display:none}.entry .desc{font-size:13px}}
 
 @media(max-width:365px){header{flex-direction:column;gap:5px}.nav{min-width:0;width:100%;justify-content:flex-start}.entry h2{min-width:0;overflow-wrap:anywhere}.links code{max-width:100%;overflow-wrap:anywhere}.demo-controls{flex-wrap:wrap}.wordmark{max-width:100%}}
+
+.nav-targets{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;font-size:12px;color:#55677d}.nav-targets span{border:1px solid #c1cbd9;padding:4px 7px;border-radius:4px}.nav-targets span:target{background:#fff1dc;border-color:#dc6419;color:#9b3a06}
