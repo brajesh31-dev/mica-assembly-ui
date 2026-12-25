@@ -1,3 +1,8 @@
+import './module-select/module-select.js';
+import './tool-tags/tool-tags.js';
+import './access-pad/access-pad.js';
+import './serial-input/serial-input.js';
+import './repair-notes/repair-notes.js';
 import './dock-navigation/dock-navigation.js';
 import './junction-tabs/junction-tabs.js';
 import './sensor-breadcrumb/sensor-breadcrumb.js';
