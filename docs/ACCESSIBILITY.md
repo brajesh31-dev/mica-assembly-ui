@@ -9,3 +9,5 @@
 - Module Grid exposes independently checkable buttons with native keyboard activation and repeated FormData keys.
 - Assembly Queue provides drag, click source/destination and Alt+arrow reorder with focus retention; invalid drops preserve state.
 - Calibration Offset is a labeled slider driven by angular input, with arrow, Page, Home, End and Zero alternatives.
+
+- Diagnostic Tree uses labeled disclosure buttons and correct expanded state. Service Lock is a form-associated switch. Recovery Arm exposes a real undo button disabled when empty. Agent Dock supplies live status text independent of art.
