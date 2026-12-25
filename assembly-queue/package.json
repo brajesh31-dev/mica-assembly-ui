@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-assembly-queue",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Reorder three physical parts on their conveyor, with undo.",
+  "main": "assembly-queue.js",
+  "exports": {
+    ".": "./assembly-queue.js",
+    "./style.css": "./assembly-queue.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "assembly-queue.js",
+    "assembly-queue.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "assembly-queue"
+  }
+}
