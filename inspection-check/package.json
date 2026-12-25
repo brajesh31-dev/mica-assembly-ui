@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-inspection-check",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Confirm a single inspection item using a physical inspection latch.",
+  "main": "inspection-check.js",
+  "exports": {
+    ".": "./inspection-check.js",
+    "./style.css": "./inspection-check.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "inspection-check.js",
+    "inspection-check.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "inspection-check"
+  }
+}
