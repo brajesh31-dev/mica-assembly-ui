@@ -54,9 +54,19 @@
     "./verification-seal": "./verification-seal/verification-seal.js",
     "./tool-copy": "./tool-copy/tool-copy.js",
     "./work-order-save": "./work-order-save/work-order-save.js",
-    "./archive-drawer": "./archive-drawer/archive-drawer.js"
+    "./archive-drawer": "./archive-drawer/archive-drawer.js",
+    "./removal-interlock": "./removal-interlock/removal-interlock.js",
+    "./retry-station": "./retry-station/retry-station.js",
+    "./change-history": "./change-history/change-history.js",
+    "./export-manifest": "./export-manifest/export-manifest.js",
+    "./assembly-review": "./assembly-review/assembly-review.js"
   },
   "files": [
+    "assembly-review",
+    "export-manifest",
+    "change-history",
+    "retry-station",
+    "removal-interlock",
     "archive-drawer",
     "work-order-save",
     "tool-copy",
@@ -113,11 +123,17 @@
     "docs",
     "README.md",
     "LICENSE",
-    "NOTICE.md"
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "llms.txt"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
-    "test": "node tests/browser.mjs"
+    "test": "node tests/browser.mjs",
+    "pack:release": "node scripts/pack-release.mjs"
   },
   "devDependencies": {
     "playwright": "1.58.2"
