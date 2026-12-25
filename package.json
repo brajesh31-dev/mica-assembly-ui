@@ -24,9 +24,19 @@
     "./tool-tags": "./tool-tags/tool-tags.js",
     "./access-pad": "./access-pad/access-pad.js",
     "./serial-input": "./serial-input/serial-input.js",
-    "./repair-notes": "./repair-notes/repair-notes.js"
+    "./repair-notes": "./repair-notes/repair-notes.js",
+    "./signal-toggle": "./signal-toggle/signal-toggle.js",
+    "./inspection-check": "./inspection-check/inspection-check.js",
+    "./power-profile": "./power-profile/power-profile.js",
+    "./torque-slider": "./torque-slider/torque-slider.js",
+    "./ratio-selector": "./ratio-selector/ratio-selector.js"
   },
   "files": [
+    "ratio-selector",
+    "torque-slider",
+    "power-profile",
+    "inspection-check",
+    "signal-toggle",
     "repair-notes",
     "serial-input",
     "access-pad",
