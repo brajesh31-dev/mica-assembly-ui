@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-change-history",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Record exact local state snapshots and restore a previous value.",
+  "main": "change-history.js",
+  "exports": {
+    ".": "./change-history.js",
+    "./style.css": "./change-history.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "change-history.js",
+    "change-history.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "change-history"
+  }
+}
