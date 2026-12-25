@@ -13,3 +13,5 @@
 .readout{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #b9c6d4;padding:9px 0;gap:10px}output{font-weight:750;text-transform:uppercase;letter-spacing:.065em;color:#42536a}.bay[data-active=true] output{color:var(--accent)}
 .eject{border:1px solid #8b9db0;background:#fff;padding:7px 14px;border-radius:6px}.hint{font-size:12px;color:#52627b;margin:0}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.well{min-width:0;min-height:0;overflow:clip}.well img{min-width:0;min-height:0;max-width:100%;max-height:100%}
