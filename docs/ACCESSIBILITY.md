@@ -1,0 +1,7 @@
+# Accessibility
+
+- Tool Bay exposes a radio group with checked state, roving tab focus, arrow/Home/End navigation, and native button actions for selection/ejection. Eject is a real button. Drag cancellation and invalid drops preserve the previous value.
+- Assembly Progress exposes a progressbar, a 0–5 range and text equivalent, with visible step names. Progress is supplied by the calling application, not inferred by animation. The demo slider is separate.
+- Alignment Range exposes two labeled slider roles, current values and constrained bounds. Arrow keys change a single unit, Page Up/Down ten, Home/End to bounds. Pointer cancellation restores the preceding pair.
+- Native focus rings remain visible. Reduced motion eliminates decorative transitions but leaves functionality available. The components require no sound, and optional sound defaults off.
+- Responsive demo tests cover 930, 390 and 320 CSS pixels in Chromium. Other browsers and assistive technologies must be reviewed before asserting support.
