@@ -1,6 +1,6 @@
 # Mica Assembly documentation
 
-The core state and art are deliberately separated. The three components use browser-native custom elements, external local WebP assets, and shadow-root CSS. Each component can be imported directly or installed independently.
+The core state and art are deliberately separated. The 55 components use browser-native custom elements, external local WebP assets, and shadow-root CSS. Each component can be imported directly or installed independently.
 
 | API | Tool Bay | Assembly Progress | Alignment Range |
 |---|---|---|---|
@@ -28,3 +28,12 @@ See [accessibility](ACCESSIBILITY.md) and [choreography](CHOREOGRAPHY.md).
 ## Navigation and discovery
 
 Dock Navigation uses real destination anchors. Junction Tabs has real tab panels and arrow navigation. Sensor Breadcrumb truncates its actual hierarchical path according to native fragment navigation. Carrier Pagination supplies bounded page values. Station Search filters real supplied records and submits a selected id.
+
+## Complete reference
+
+- [All 55 component contracts](CATALOG.md)
+- [Install and distribution](INSTALL.md)
+- [Architecture](ARCHITECTURE.md)
+- [Accessibility](ACCESSIBILITY.md)
+- [Choreography](CHOREOGRAPHY.md)
+- [Changelog](../CHANGELOG.md)
