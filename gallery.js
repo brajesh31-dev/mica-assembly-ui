@@ -1,3 +1,8 @@
+import './batch-intake/batch-intake.js';
+import './connector-drop/connector-drop.js';
+import './cable-route/cable-route.js';
+import './task-dependencies/task-dependencies.js';
+import './parts-compare/parts-compare.js';
 import './precision-stepper/precision-stepper.js';
 import './bench-timer/bench-timer.js';
 import './shift-calendar/shift-calendar.js';
