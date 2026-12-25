@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-task-dependencies",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Reorder operations while preserving actual prerequisites.",
+  "main": "task-dependencies.js",
+  "exports": {
+    ".": "./task-dependencies.js",
+    "./style.css": "./task-dependencies.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "task-dependencies.js",
+    "task-dependencies.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "task-dependencies"
+  }
+}
