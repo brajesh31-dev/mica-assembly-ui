@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-serial-input",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Format and validate an MCA serial label.",
+  "main": "serial-input.js",
+  "exports": {
+    ".": "./serial-input.js",
+    "./style.css": "./serial-input.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "serial-input.js",
+    "serial-input.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "serial-input"
+  }
+}
