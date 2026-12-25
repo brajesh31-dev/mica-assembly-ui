@@ -20,6 +20,11 @@ Mica Assembly turns mechanical miniature objects into actual reusable web compon
 | [Service Lock](service-lock/) | Engage a reversible preference lock with a physical interlock. | See component API | `npm i @brajesh31-dev/mica-service-lock` |
 | [Recovery Arm](recovery-arm/) | Recover the previous actual local application value. | See component API | `npm i @brajesh31-dev/mica-recovery-arm` |
 | [Agent Dock](agent-dock/) | Display actual supplied agent status through original character poses. | See component API | `npm i @brajesh31-dev/mica-agent-dock` |
+| [Dock Navigation](dock-navigation/) | Navigate between real workshop destinations with physical docked links. | See component API | `npm i @brajesh31-dev/mica-dock-navigation` |
+| [Junction Tabs](junction-tabs/) | Switch panels using three physical junction contacts. | See component API | `npm i @brajesh31-dev/mica-junction-tabs` |
+| [Sensor Breadcrumb](sensor-breadcrumb/) | Follow an actual hierarchical path of linked sensor tags. | See component API | `npm i @brajesh31-dev/mica-sensor-breadcrumb` |
+| [Carrier Pagination](carrier-pagination/) | Move a physical inspection carriage to one of five pages. | See component API | `npm i @brajesh31-dev/mica-carrier-pagination` |
+| [Station Search](station-search/) | Filter and select actual station records within a scanner. | See component API | `npm i @brajesh31-dev/mica-station-search` |
 
 The commands are intended registry names. Until the package is published, install a local checkout with `npm install ./tool-bay`, or pack the individual folder using `npm pack ./tool-bay`. No npm publication is claimed.
 
@@ -68,4 +73,4 @@ See [Accessibility](docs/ACCESSIBILITY.md), [Choreography](docs/CHOREOGRAPHY.md)
 
 ## Status
 
-Ten flagship and companion components are implemented; target: 55 distinct controls, expanded after interaction and visual checks. No fake hardware connection or upload is represented.
+Fifteen flagship and companion components are implemented; target: 55 distinct controls, expanded after interaction and visual checks. No fake hardware connection or upload is represented.
