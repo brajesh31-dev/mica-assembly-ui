@@ -1,0 +1,11 @@
+const art=n=>new URL('./art/'+n+'.webp',import.meta.url).href;
+export class MicaPrecisionStepper extends HTMLElement{
+ static formAssociated=true;static observedAttributes=['value','disabled'];#f;#value=0;
+ constructor(){super();this.#f=this.attachInternals();this.attachShadow({mode:'open'});this.shadowRoot.innerHTML=`<link rel="stylesheet" href="${new URL('./precision-stepper.css',import.meta.url)}"><div class="counter"><img src="${art('counter')}" alt=""><button type="button" class="minus" aria-label="Decrease"><img src="${art('minus')}" alt=""><span>−</span></button><input type="number" aria-label="Count" min="0" max="99" step="1"><button type="button" class="plus" aria-label="Increase"><img src="${art('plus')}" alt=""><span>+</span></button></div><output aria-live="polite"></output>`;let s=this.shadowRoot,i=s.querySelector('input');s.querySelector('.minus').addEventListener('click',()=>this.#change(this.value-1));s.querySelector('.plus').addEventListener('click',()=>this.#change(this.value+1));i.addEventListener('change',()=>this.#change(i.valueAsNumber));i.addEventListener('input',()=>{if(i.value!==''&&Number.isInteger(i.valueAsNumber)&&i.valueAsNumber>=0&&i.valueAsNumber<=99){this.#value=i.valueAsNumber;this.#paint(false)}})}
+ connectedCallback(){this.value=this.getAttribute('value')??3}attributeChangedCallback(n){if(n==='value')this.value=this.getAttribute('value')??3;else this.#paint()}
+ get value(){return this.#value}set value(n){n=Number(n);if(Number.isFinite(n))this.#value=Math.max(0,Math.min(99,Math.round(n)));this.#paint()}
+ formResetCallback(){this.value=this.getAttribute('value')??3}formStateRestoreCallback(v){this.value=v}formDisabledCallback(){this.#paint()}
+ #change(n){this.value=n;this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))}
+ #paint(update=true){let s=this.shadowRoot,i=s.querySelector('input'),d=this.hasAttribute('disabled')||this.matches(':disabled');if(update)i.value=String(this.value);i.disabled=d;s.querySelector('.minus').disabled=d||this.value===0;s.querySelector('.plus').disabled=d||this.value===99;s.querySelector('output').textContent=this.value+' / 99 units';this.#f.setFormValue(String(this.value))}
+}
+if(!customElements.get('mica-precision-stepper'))customElements.define('mica-precision-stepper',MicaPrecisionStepper)
