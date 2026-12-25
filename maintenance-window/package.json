@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-maintenance-window",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose a constrained start and end time on two physical rails.",
+  "main": "maintenance-window.js",
+  "exports": {
+    ".": "./maintenance-window.js",
+    "./style.css": "./maintenance-window.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "maintenance-window.js",
+    "maintenance-window.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "maintenance-window"
+  }
+}
