@@ -1,0 +1,9 @@
+const art=n=>new URL('./art/'+n+'.webp',import.meta.url).href,profiles=[['eco','Eco'],['balanced','Balanced'],['performance','Performance']];
+export class MicaPowerProfile extends HTMLElement{
+ static formAssociated=true;static observedAttributes=['value','disabled'];#f;
+ constructor(){super();this.#f=this.attachInternals();this.attachShadow({mode:'open'});this.shadowRoot.innerHTML=`<link rel="stylesheet" href="${new URL('./power-profile.css',import.meta.url)}"><fieldset><legend>Power profile</legend><div class="console"><img class="base" src="${art('console')}" alt=""><div class="slots">${profiles.map(([id,label])=>`<label><input type="radio" name="profile" value="${id}" aria-label="${label}"><img src="${art(id)}" alt=""><span>${label}</span></label>`).join('')}</div></div></fieldset><output aria-live="polite"></output>`;this.shadowRoot.addEventListener('change',e=>{if(e.target.matches('input')){this.#paint();this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))}})}
+ connectedCallback(){this.value=this.getAttribute('value')||'balanced'}attributeChangedCallback(n){if(n==='value')this.value=this.getAttribute('value')||'balanced';else this.#paint()}get value(){return this.shadowRoot.querySelector('input:checked')?.value||'balanced'}set value(v){if(!profiles.some(([id])=>id===v))v='balanced';this.shadowRoot.querySelector('input[value="'+v+'"]').checked=true;this.#paint()}
+ formResetCallback(){this.value=this.getAttribute('value')||'balanced'}formStateRestoreCallback(v){this.value=v}formDisabledCallback(){this.#paint()}
+ #paint(){let s=this.shadowRoot;s.querySelector('fieldset').disabled=this.hasAttribute('disabled')||this.matches(':disabled');s.querySelector('output').textContent=profiles.find(([id])=>id===this.value)[1]+' selected';this.#f.setFormValue(this.value)}
+}
+if(!customElements.get('mica-power-profile'))customElements.define('mica-power-profile',MicaPowerProfile)
