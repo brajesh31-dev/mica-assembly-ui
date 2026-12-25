@@ -17,4 +17,4 @@ jobs:
       - run: npx playwright install --with-deps --only-shell chromium
       - run: npm test
       - run: |
-          for component in tool-bay assembly-progress alignment-range module-grid assembly-queue calibration-offset diagnostic-tree service-lock recovery-arm agent-dock dock-navigation junction-tabs sensor-breadcrumb carrier-pagination station-search module-select tool-tags access-pad serial-input repair-notes; do npm pack "./$component" --dry-run; done
+          for component in tool-bay assembly-progress alignment-range module-grid assembly-queue calibration-offset diagnostic-tree service-lock recovery-arm agent-dock dock-navigation junction-tabs sensor-breadcrumb carrier-pagination station-search module-select tool-tags access-pad serial-input repair-notes signal-toggle inspection-check power-profile torque-slider ratio-selector; do npm pack "./$component" --dry-run; done
