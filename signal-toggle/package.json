@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-signal-toggle",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Enable or disable a notification preference with a mechanical signal lever.",
+  "main": "signal-toggle.js",
+  "exports": {
+    ".": "./signal-toggle.js",
+    "./style.css": "./signal-toggle.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "signal-toggle.js",
+    "signal-toggle.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "signal-toggle"
+  }
+}
