@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-assembly-review",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Validate, review, edit and confirm an exact local configuration.",
+  "main": "assembly-review.js",
+  "exports": {
+    ".": "./assembly-review.js",
+    "./style.css": "./assembly-review.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "assembly-review.js",
+    "assembly-review.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "assembly-review"
+  }
+}
