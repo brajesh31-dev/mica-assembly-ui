@@ -1,3 +1,8 @@
+import './precision-stepper/precision-stepper.js';
+import './bench-timer/bench-timer.js';
+import './shift-calendar/shift-calendar.js';
+import './maintenance-window/maintenance-window.js';
+import './cycle-schedule/cycle-schedule.js';
 import './signal-toggle/signal-toggle.js';
 import './inspection-check/inspection-check.js';
 import './power-profile/power-profile.js';
