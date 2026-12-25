@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-assembly-progress",
+  "version": "0.1.0",
+  "description": "Render real assembly progress as original mechanical parts.",
+  "type": "module",
+  "main": "assembly-progress.js",
+  "exports": {
+    ".": "./assembly-progress.js",
+    "./style.css": "./assembly-progress.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "assembly-progress.js",
+    "assembly-progress.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "assembly-progress"
+  },
+  "author": "Brajesh Kumar"
+}
