@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-part-quantity-split",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Allocate a conserved integer total between two receiving trays.",
+  "main": "part-quantity-split.js",
+  "exports": {
+    ".": "./part-quantity-split.js",
+    "./style.css": "./part-quantity-split.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "part-quantity-split.js",
+    "part-quantity-split.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "part-quantity-split"
+  }
+}
