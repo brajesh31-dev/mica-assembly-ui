@@ -44,9 +44,19 @@
     "./color-calibration": "./color-calibration/color-calibration.js",
     "./material-rating": "./material-rating/material-rating.js",
     "./heat-status": "./heat-status/heat-status.js",
-    "./signal-notice": "./signal-notice/signal-notice.js"
+    "./signal-notice": "./signal-notice/signal-notice.js",
+    "./queue-filter": "./queue-filter/queue-filter.js",
+    "./sort-rack": "./sort-rack/sort-rack.js",
+    "./inventory-grid": "./inventory-grid/inventory-grid.js",
+    "./capacity-budget": "./capacity-budget/capacity-budget.js",
+    "./part-quantity-split": "./part-quantity-split/part-quantity-split.js"
   },
   "files": [
+    "part-quantity-split",
+    "capacity-budget",
+    "inventory-grid",
+    "sort-rack",
+    "queue-filter",
     "signal-notice",
     "heat-status",
     "material-rating",
