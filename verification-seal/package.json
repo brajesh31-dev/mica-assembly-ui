@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-verification-seal",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Show explicitly supplied verification success, failure or pending.",
+  "main": "verification-seal.js",
+  "exports": {
+    ".": "./verification-seal.js",
+    "./style.css": "./verification-seal.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "verification-seal.js",
+    "verification-seal.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "verification-seal"
+  }
+}
