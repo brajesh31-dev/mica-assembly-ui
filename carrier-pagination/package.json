@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-carrier-pagination",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Move a physical inspection carriage to one of five pages.",
+  "main": "carrier-pagination.js",
+  "exports": {
+    ".": "./carrier-pagination.js",
+    "./style.css": "./carrier-pagination.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "carrier-pagination.js",
+    "carrier-pagination.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "carrier-pagination"
+  }
+}
