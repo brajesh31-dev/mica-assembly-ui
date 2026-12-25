@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-sort-rack",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Sort actual equipment records with stable selectable keys.",
+  "main": "sort-rack.js",
+  "exports": {
+    ".": "./sort-rack.js",
+    "./style.css": "./sort-rack.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "sort-rack.js",
+    "sort-rack.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "sort-rack"
+  }
+}
