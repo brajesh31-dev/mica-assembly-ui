@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-capacity-budget",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Allocate a conserved twelve-unit resource across three chambers.",
+  "main": "capacity-budget.js",
+  "exports": {
+    ".": "./capacity-budget.js",
+    "./style.css": "./capacity-budget.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "capacity-budget.js",
+    "capacity-budget.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "capacity-budget"
+  }
+}
