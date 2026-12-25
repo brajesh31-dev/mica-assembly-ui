@@ -13,6 +13,9 @@ Mica Assembly turns mechanical miniature objects into actual reusable web compon
 | [Tool Bay](tool-bay/) | Form-associated tool choice | Tap, drag to socket, keyboard, eject | `npm i @brajesh31-dev/mica-tool-bay` |
 | [Assembly Progress](assembly-progress/) | Application-driven 0–5 stage status | Actual supplied value assembles parts | `npm i @brajesh31-dev/mica-assembly-progress` |
 | [Alignment Range](alignment-range/) | Form-associated bounded pair | Drag calibrated jaws, keyboard, reset | `npm i @brajesh31-dev/mica-alignment-range` |
+| [Module Grid](module-grid/) | Choose independent modules by seating them in a physical dock. | See component API | `npm i @brajesh31-dev/mica-module-grid` |
+| [Assembly Queue](assembly-queue/) | Reorder three physical parts on their conveyor, with undo. | See component API | `npm i @brajesh31-dev/mica-assembly-queue` |
+| [Calibration Offset](calibration-offset/) | Set a precise signed offset by turning an actual rotary instrument. | See component API | `npm i @brajesh31-dev/mica-calibration-offset` |
 
 The commands are intended registry names. Until the package is published, install a local checkout with `npm install ./tool-bay`, or pack the individual folder using `npm pack ./tool-bay`. No npm publication is claimed.
 
@@ -61,4 +64,4 @@ See [Accessibility](docs/ACCESSIBILITY.md), [Choreography](docs/CHOREOGRAPHY.md)
 
 ## Status
 
-Initial three flagship components are implemented in this candidate; additional modules will be added only after genuine interaction and visual checks. No fake hardware connection or upload is represented.
+Six flagship and companion components are implemented; target: 55 distinct controls, expanded after interaction and visual checks. No fake hardware connection or upload is represented.
