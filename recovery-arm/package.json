@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-recovery-arm",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Recover the previous actual local application value.",
+  "main": "recovery-arm.js",
+  "exports": {
+    ".": "./recovery-arm.js",
+    "./style.css": "./recovery-arm.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "recovery-arm.js",
+    "recovery-arm.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "recovery-arm"
+  }
+}
