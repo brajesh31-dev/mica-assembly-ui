@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-module-select",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select a real module from the dispenser.",
+  "main": "module-select.js",
+  "exports": {
+    ".": "./module-select.js",
+    "./style.css": "./module-select.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "module-select.js",
+    "module-select.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "module-select"
+  }
+}
