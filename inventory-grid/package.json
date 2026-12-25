@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-inventory-grid",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select and inspect actual inventory records.",
+  "main": "inventory-grid.js",
+  "exports": {
+    ".": "./inventory-grid.js",
+    "./style.css": "./inventory-grid.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "inventory-grid.js",
+    "inventory-grid.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "inventory-grid"
+  }
+}
