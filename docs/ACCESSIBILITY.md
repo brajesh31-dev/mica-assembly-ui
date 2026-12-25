@@ -23,3 +23,5 @@ Time fixtures use real native buttons and inputs, correctly formatted dates, con
 Intake uses file inputs and explicit local limits. Every cable, dependency move and comparison range has a keyboard path and state announcement.
 
 Inspection supports keyboard lens movement and native sliders, rating radio choices, explicit supplied status and reversible priority notice dismissal.
+
+Inventory uses native select, buttons and range inputs; record quantities, remaining budget and exact allocation have live announcements.
