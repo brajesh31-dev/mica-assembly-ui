@@ -27,3 +27,5 @@ Inspection supports keyboard lens movement and native sliders, rating radio choi
 Inventory uses native select, buttons and range inputs; record quantities, remaining budget and exact allocation have live announcements.
 
 Progress and verification convey caller-supplied state; copy, local storage, archive and restore buttons report actual results. No hardware action or external network upload.
+
+Final controls support native confirmation with Escape/cancel, matching retry IDs, local history restore, exact preview/export, and a validated multi-step form review.
