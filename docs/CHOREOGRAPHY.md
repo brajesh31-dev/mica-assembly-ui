@@ -9,3 +9,7 @@ The light workshop palette is ivory, graphite, cobalt and orange. Rendered origi
 | Alignment Range | Move either ridged jaw | A five-unit minimum gap remains invariant; exact value follows the pointer | Move in either direction, or cancel to restore the initial pair |
 
 The concept studies were generated before implementation; the sprite atlases were generated from the selected visual direction, converted to independently addressable WebPs, and sized with consistent attachment points. Contact sound uses a brief, opt-in Web Audio tone. Motion can be disabled without changing any value. Gallery automation does not falsely present a completed operation.
+
+## First companion controls
+
+Module Grid: a real three-slot docking fixture; each chosen module lowers into its matching cavity. Assembly Queue: parts transfer between numbered conveyor carriers and can be undone. Calibration Offset: the knob rotates using actual signed angular motion while its separate spindle translates. No mechanism invents a value.
