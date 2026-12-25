@@ -11,3 +11,5 @@
 - Calibration Offset is a labeled slider driven by angular input, with arrow, Page, Home, End and Zero alternatives.
 
 - Diagnostic Tree uses labeled disclosure buttons and correct expanded state. Service Lock is a form-associated switch. Recovery Arm exposes a real undo button disabled when empty. Agent Dock supplies live status text independent of art.
+
+Navigation anchors preserve link semantics; breadcrumbs identify the current path. Junction Tabs provides a tablist and tabpanel with roving focus. Carrier Pagination has bounded, labeled buttons and aria-current. Station Search supports a named combobox, actual listbox options, arrow navigation, Enter, Escape and empty state.
