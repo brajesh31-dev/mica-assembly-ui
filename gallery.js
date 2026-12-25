@@ -1,3 +1,8 @@
+import './removal-interlock/removal-interlock.js';
+import './retry-station/retry-station.js';
+import './change-history/change-history.js';
+import './export-manifest/export-manifest.js';
+import './assembly-review/assembly-review.js';
 import './firmware-progress/firmware-progress.js';
 import './verification-seal/verification-seal.js';
 import './tool-copy/tool-copy.js';
@@ -66,3 +71,5 @@ document.querySelector("#demo-heat").addEventListener("change",e=>document.query
 
 document.querySelector("#firmware-demo").addEventListener("input",e=>document.querySelector("mica-firmware-progress").value=Number(e.target.value));
 document.querySelector("#verification-demo").addEventListener("change",e=>document.querySelector("mica-verification-seal").value=e.target.value);
+
+const retryStation=document.querySelector('mica-retry-station'),retryButtons=[document.querySelector('#retry-success'),document.querySelector('#retry-fail')];retryStation.addEventListener('retry-request',()=>retryButtons.forEach(b=>b.disabled=false));retryButtons.forEach((b,i)=>b.addEventListener('click',()=>{retryStation.resolve(retryStation.requestId,i===0);retryButtons.forEach(x=>x.disabled=true)}));
