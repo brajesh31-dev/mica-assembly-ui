@@ -1,0 +1,10 @@
+const art=n=>new URL('./art/'+n+'.webp',import.meta.url).href;
+export class MicaRepairNotes extends HTMLElement{
+ static formAssociated=true;static observedAttributes=['value','disabled'];#f;
+ constructor(){super();this.#f=this.attachInternals();this.attachShadow({mode:'open'});this.shadowRoot.innerHTML=`<link rel="stylesheet" href="${new URL('./repair-notes.css',import.meta.url)}"><div class="slate"><img src="${art('slate')}" alt=""><textarea aria-label="Repair notes" maxlength="300" placeholder="Record findings…"></textarea><img class="stylus" src="${art('stylus')}" alt=""><img class="lamp" src="${art('lamp')}" alt=""></div><div class="foot"><output aria-live="polite"></output><button type="button">Clear note</button></div>`;let s=this.shadowRoot,i=s.querySelector('textarea');i.addEventListener('input',()=>this.#paint());i.addEventListener('focus',()=>s.querySelector('.slate').classList.add('editing'));i.addEventListener('blur',()=>s.querySelector('.slate').classList.remove('editing'));s.querySelector('button').addEventListener('click',()=>{this.value='';this.dispatchEvent(new Event('input',{bubbles:true,composed:true}));i.focus()})}
+ connectedCallback(){this.value=this.getAttribute('value')||''}attributeChangedCallback(n){if(n==='value')this.value=this.getAttribute('value')||'';else this.#paint()}
+ get value(){return this.shadowRoot.querySelector('textarea').value}set value(v){this.shadowRoot.querySelector('textarea').value=String(v??'').slice(0,300);this.#paint()}
+ formResetCallback(){this.value=this.getAttribute('value')||''}formStateRestoreCallback(v){this.value=v}formDisabledCallback(){this.#paint()}
+ #paint(){let s=this.shadowRoot,i=s.querySelector('textarea'),disabled=this.hasAttribute('disabled')||this.matches(':disabled');i.disabled=disabled;s.querySelector('button').disabled=disabled||!this.value;s.querySelector('.lamp').classList.toggle('active',!!this.value);s.querySelector('output').textContent=this.value.length+' / 300 characters';this.#f.setFormValue(this.value)}
+}
+if(!customElements.get('mica-repair-notes'))customElements.define('mica-repair-notes',MicaRepairNotes)
