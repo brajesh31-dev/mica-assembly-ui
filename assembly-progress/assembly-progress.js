@@ -3,7 +3,7 @@ const names=['Legs','Chassis','Arms','Head','Sensors'];
 export class MicaAssemblyProgress extends HTMLElement {
  static observedAttributes=['value'];
  #value=0;
- constructor(){super();this.attachShadow({mode:'open'});this.shadowRoot.innerHTML=`<link rel="stylesheet" href="${new URL('./assembly-progress.css',import.meta.url)}">
+ constructor(){super();this.attachShadow({mode:'open'});this.shadowRoot.innerHTML=`<style>.part:not(.done){opacity:0}</style><link rel="stylesheet" href="${new URL('./assembly-progress.css',import.meta.url)}">
  <div class="assembly"><div class="stage" aria-hidden="true"><img class="arm" src="${asset('arm')}" alt=""><img class="platform" src="${asset('platform')}" alt="">
   ${['legs','torso','arms','head','sensors'].map((n,i)=>`<img class="part ${n}" data-stage="${i+1}" src="${asset(n)}" alt="">`).join('')}
   <span class="contact"></span></div>
