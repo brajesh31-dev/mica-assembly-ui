@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-parts-compare",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Reveal two registered images using a moving comparison separator.",
+  "main": "parts-compare.js",
+  "exports": {
+    ".": "./parts-compare.js",
+    "./style.css": "./parts-compare.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "parts-compare.js",
+    "parts-compare.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "parts-compare"
+  }
+}
