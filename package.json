@@ -34,9 +34,19 @@
     "./bench-timer": "./bench-timer/bench-timer.js",
     "./shift-calendar": "./shift-calendar/shift-calendar.js",
     "./maintenance-window": "./maintenance-window/maintenance-window.js",
-    "./cycle-schedule": "./cycle-schedule/cycle-schedule.js"
+    "./cycle-schedule": "./cycle-schedule/cycle-schedule.js",
+    "./batch-intake": "./batch-intake/batch-intake.js",
+    "./connector-drop": "./connector-drop/connector-drop.js",
+    "./cable-route": "./cable-route/cable-route.js",
+    "./task-dependencies": "./task-dependencies/task-dependencies.js",
+    "./parts-compare": "./parts-compare/parts-compare.js"
   },
   "files": [
+    "parts-compare",
+    "task-dependencies",
+    "cable-route",
+    "connector-drop",
+    "batch-intake",
     "cycle-schedule",
     "maintenance-window",
     "shift-calendar",
