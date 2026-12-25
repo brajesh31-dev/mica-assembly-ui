@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-shift-calendar",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose a valid date on an interactive monthly shift board.",
+  "main": "shift-calendar.js",
+  "exports": {
+    ".": "./shift-calendar.js",
+    "./style.css": "./shift-calendar.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "shift-calendar.js",
+    "shift-calendar.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "shift-calendar"
+  }
+}
