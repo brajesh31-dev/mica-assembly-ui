@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-tool-copy",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Copy an exact local value, with an honest manual fallback.",
+  "main": "tool-copy.js",
+  "exports": {
+    ".": "./tool-copy.js",
+    "./style.css": "./tool-copy.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "tool-copy.js",
+    "tool-copy.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "tool-copy"
+  }
+}
