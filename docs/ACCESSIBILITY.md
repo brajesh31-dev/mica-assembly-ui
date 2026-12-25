@@ -21,3 +21,5 @@ Signal and inspection toggles use native checkboxes; motor and ratio selections 
 Time fixtures use real native buttons and inputs, correctly formatted dates, constrained ranges, independent weekday choices and a local monotonic timer.
 
 Intake uses file inputs and explicit local limits. Every cable, dependency move and comparison range has a keyboard path and state announcement.
+
+Inspection supports keyboard lens movement and native sliders, rating radio choices, explicit supplied status and reversible priority notice dismissal.
