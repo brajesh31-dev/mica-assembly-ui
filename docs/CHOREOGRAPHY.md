@@ -29,3 +29,5 @@ Intake and routing: actual locally selected file cards seat in the bay; valid JS
 Inspection: the movable lens magnifies the same board image at actual selected coordinates; hue and saturation drive a true HSL swatch; rating seats actual chosen material coupons; the heat pointer and lamp only show caller-provided status; notification sheets are fed or returned based on real priority queue state.
 
 Inventory: sorting gate bins represent actual matching counts; rack order follows stable sort; cabinet selection exposes real record quantities; allocated tokens obey the twelve-unit conservation rule; two-bin allocation always preserves total quantity.
+
+Document mechanisms: firmware cells fill only for caller-supplied progress; verification head lowers only on a supplied result; copy plate emerges only after actual clipboard success; draft cartridge seats after explicit local save; archive cards follow actual local archive entries.
