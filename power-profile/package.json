@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-power-profile",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose one real power preference by seating its motor cartridge.",
+  "main": "power-profile.js",
+  "exports": {
+    ".": "./power-profile.js",
+    "./style.css": "./power-profile.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "power-profile.js",
+    "power-profile.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "power-profile"
+  }
+}
