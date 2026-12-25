@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-precision-stepper",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Adjust a bounded count through a real mechanical tally counter.",
+  "main": "precision-stepper.js",
+  "exports": {
+    ".": "./precision-stepper.js",
+    "./style.css": "./precision-stepper.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "precision-stepper.js",
+    "precision-stepper.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "precision-stepper"
+  }
+}
