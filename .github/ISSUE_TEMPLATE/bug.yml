@@ -1,0 +1,14 @@
+name: Report an interaction bug
+description: A reproducible functional, visual, or accessibility issue
+body:
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      description: Include the component, browser, viewport, interaction and expected result.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
