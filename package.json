@@ -1,0 +1,33 @@
+{
+  "name": "@brajesh31-dev/mica-assembly-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Original mechanical robotics UI components.",
+  "exports": {
+    "./tool-bay": "./tool-bay/tool-bay.js",
+    "./assembly-progress": "./assembly-progress/assembly-progress.js",
+    "./alignment-range": "./alignment-range/alignment-range.js"
+  },
+  "files": [
+    "tool-bay",
+    "assembly-progress",
+    "alignment-range",
+    "gallery.js",
+    "gallery.css",
+    "index.html",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  },
+  "license": "MIT",
+  "author": "Brajesh Kumar"
+}
