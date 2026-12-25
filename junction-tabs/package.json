@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-junction-tabs",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Switch panels using three physical junction contacts.",
+  "main": "junction-tabs.js",
+  "exports": {
+    ".": "./junction-tabs.js",
+    "./style.css": "./junction-tabs.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "junction-tabs.js",
+    "junction-tabs.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "junction-tabs"
+  }
+}
