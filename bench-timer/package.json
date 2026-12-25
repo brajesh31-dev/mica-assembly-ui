@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-bench-timer",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Start, pause, resume and reset a real local countdown.",
+  "main": "bench-timer.js",
+  "exports": {
+    ".": "./bench-timer.js",
+    "./style.css": "./bench-timer.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "bench-timer.js",
+    "bench-timer.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "bench-timer"
+  }
+}
