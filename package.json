@@ -19,9 +19,19 @@
     "./junction-tabs": "./junction-tabs/junction-tabs.js",
     "./sensor-breadcrumb": "./sensor-breadcrumb/sensor-breadcrumb.js",
     "./carrier-pagination": "./carrier-pagination/carrier-pagination.js",
-    "./station-search": "./station-search/station-search.js"
+    "./station-search": "./station-search/station-search.js",
+    "./module-select": "./module-select/module-select.js",
+    "./tool-tags": "./tool-tags/tool-tags.js",
+    "./access-pad": "./access-pad/access-pad.js",
+    "./serial-input": "./serial-input/serial-input.js",
+    "./repair-notes": "./repair-notes/repair-notes.js"
   },
   "files": [
+    "repair-notes",
+    "serial-input",
+    "access-pad",
+    "tool-tags",
+    "module-select",
     "tool-bay",
     "assembly-progress",
     "alignment-range",
