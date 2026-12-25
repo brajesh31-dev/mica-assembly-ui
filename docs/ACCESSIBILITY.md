@@ -19,3 +19,5 @@ The form fixtures use native select, input, password input, textarea and buttons
 Signal and inspection toggles use native checkboxes; motor and ratio selections use native radios, and the torque range supports arrow keys and native boundaries. All retain form reset and reduced motion.
 
 Time fixtures use real native buttons and inputs, correctly formatted dates, constrained ranges, independent weekday choices and a local monotonic timer.
+
+Intake uses file inputs and explicit local limits. Every cable, dependency move and comparison range has a keyboard path and state announcement.
