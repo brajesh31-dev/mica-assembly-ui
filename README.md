@@ -16,6 +16,10 @@ Mica Assembly turns mechanical miniature objects into actual reusable web compon
 | [Module Grid](module-grid/) | Choose independent modules by seating them in a physical dock. | See component API | `npm i @brajesh31-dev/mica-module-grid` |
 | [Assembly Queue](assembly-queue/) | Reorder three physical parts on their conveyor, with undo. | See component API | `npm i @brajesh31-dev/mica-assembly-queue` |
 | [Calibration Offset](calibration-offset/) | Set a precise signed offset by turning an actual rotary instrument. | See component API | `npm i @brajesh31-dev/mica-calibration-offset` |
+| [Diagnostic Tree](diagnostic-tree/) | Open mechanical cover plates to inspect hierarchical diagnostic entries. | See component API | `npm i @brajesh31-dev/mica-diagnostic-tree` |
+| [Service Lock](service-lock/) | Engage a reversible preference lock with a physical interlock. | See component API | `npm i @brajesh31-dev/mica-service-lock` |
+| [Recovery Arm](recovery-arm/) | Recover the previous actual local application value. | See component API | `npm i @brajesh31-dev/mica-recovery-arm` |
+| [Agent Dock](agent-dock/) | Display actual supplied agent status through original character poses. | See component API | `npm i @brajesh31-dev/mica-agent-dock` |
 
 The commands are intended registry names. Until the package is published, install a local checkout with `npm install ./tool-bay`, or pack the individual folder using `npm pack ./tool-bay`. No npm publication is claimed.
 
@@ -64,4 +68,4 @@ See [Accessibility](docs/ACCESSIBILITY.md), [Choreography](docs/CHOREOGRAPHY.md)
 
 ## Status
 
-Six flagship and companion components are implemented; target: 55 distinct controls, expanded after interaction and visual checks. No fake hardware connection or upload is represented.
+Ten flagship and companion components are implemented; target: 55 distinct controls, expanded after interaction and visual checks. No fake hardware connection or upload is represented.
