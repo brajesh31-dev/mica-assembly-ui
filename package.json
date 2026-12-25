@@ -14,7 +14,12 @@
     "./diagnostic-tree": "./diagnostic-tree/diagnostic-tree.js",
     "./service-lock": "./service-lock/service-lock.js",
     "./recovery-arm": "./recovery-arm/recovery-arm.js",
-    "./agent-dock": "./agent-dock/agent-dock.js"
+    "./agent-dock": "./agent-dock/agent-dock.js",
+    "./dock-navigation": "./dock-navigation/dock-navigation.js",
+    "./junction-tabs": "./junction-tabs/junction-tabs.js",
+    "./sensor-breadcrumb": "./sensor-breadcrumb/sensor-breadcrumb.js",
+    "./carrier-pagination": "./carrier-pagination/carrier-pagination.js",
+    "./station-search": "./station-search/station-search.js"
   },
   "files": [
     "tool-bay",
@@ -27,6 +32,11 @@
     "recovery-arm",
     "service-lock",
     "diagnostic-tree",
+    "station-search",
+    "carrier-pagination",
+    "sensor-breadcrumb",
+    "junction-tabs",
+    "dock-navigation",
     "gallery.js",
     "gallery.css",
     "index.html",
