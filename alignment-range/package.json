@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/mica-alignment-range",
+  "version": "0.1.0",
+  "description": "Set a constrained pair of numeric limits with mechanical jaws.",
+  "type": "module",
+  "main": "alignment-range.js",
+  "exports": {
+    ".": "./alignment-range.js",
+    "./style.css": "./alignment-range.css",
+    "./art/*": "./art/*"
+  },
+  "files": [
+    "alignment-range.js",
+    "alignment-range.css",
+    "art",
+    "index.html",
+    "demo.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mica-assembly-ui.git",
+    "directory": "alignment-range"
+  },
+  "author": "Brajesh Kumar"
+}
