@@ -73,4 +73,4 @@ See [Accessibility](docs/ACCESSIBILITY.md), [Choreography](docs/CHOREOGRAPHY.md)
 
 ## Status
 
-Forty flagship and companion components are implemented; target: 55 distinct controls, expanded after interaction and visual checks. No fake hardware connection or upload is represented.
+Forty-five flagship and companion components are implemented; target: 55 distinct controls, expanded after interaction and visual checks. No fake hardware connection or upload is represented.
