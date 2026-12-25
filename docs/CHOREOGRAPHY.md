@@ -13,3 +13,5 @@ The concept studies were generated before implementation; the sprite atlases wer
 ## First companion controls
 
 Module Grid: a real three-slot docking fixture; each chosen module lowers into its matching cavity. Assembly Queue: parts transfer between numbered conveyor carriers and can be undone. Calibration Offset: the knob rotates using actual signed angular motion while its separate spindle translates. No mechanism invents a value.
+
+Diagnostic Tree hinges an individually rendered cover over each actual branch. Service Lock slides a metal pin with an expressive handle; the real checked state remains independent of motion. Recovery Arm transports a cube from its held configuration into a recovery cradle on undo. Agent Dock swaps aligned original character poses solely in response to supplied state.
