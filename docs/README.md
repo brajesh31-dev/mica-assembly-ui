@@ -24,3 +24,7 @@ See [accessibility](ACCESSIBILITY.md) and [choreography](CHOREOGRAPHY.md).
 - Service Lock: physical form-associated switch.
 - Recovery Arm: record and undo local values.
 - Agent Dock: supplied agent state and message.
+
+## Navigation and discovery
+
+Dock Navigation uses real destination anchors. Junction Tabs has real tab panels and arrow navigation. Sensor Breadcrumb truncates its actual hierarchical path according to native fragment navigation. Carrier Pagination supplies bounded page values. Station Search filters real supplied records and submits a selected id.
